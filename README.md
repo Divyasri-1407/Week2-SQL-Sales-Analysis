@@ -9,7 +9,7 @@ The work covers the Week 2 topics: `SELECT`, `WHERE`, `GROUP BY`, `ORDER BY`, ag
 `order_id`, `customer_name`, `order_date`, `category`, `sub_category`, `product_name`, `quantity`, `unit_price`, `total_price`, `region`.
 
 ## Files
-- `01_create_sales_table.sql` – creates the database and empty sales table.
+- `01_create_and_load_sales_table.sql` – creates the database and empty sales table.
 - `02_sales_analysis_queries.sql` – analysis queries.
 
 ## How to run
